@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "FBHGbASn0W8y8VwmozhfCFOQs6NgV98B7YMNTMzUO6I=",
+  "Source": "AuthSampleToken",
+  "BasePath": "_content/AuthSampleToken",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

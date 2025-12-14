@@ -1,0 +1,202 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Codes\\CSharp\\AuthSampleToken\\backend\\AuthSampleToken\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3824BB33-018D-45D5-8BAA-259375FCC544}|AuthSampleToken\\AuthSampleToken.csproj|d:\\codes\\csharp\\authsampletoken\\backend\\authsampletoken\\authsampletoken\\models\\loginmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3824BB33-018D-45D5-8BAA-259375FCC544}|AuthSampleToken\\AuthSampleToken.csproj|solutionrelative:authsampletoken\\models\\loginmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3824BB33-018D-45D5-8BAA-259375FCC544}|AuthSampleToken\\AuthSampleToken.csproj|d:\\codes\\csharp\\authsampletoken\\backend\\authsampletoken\\authsampletoken\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3824BB33-018D-45D5-8BAA-259375FCC544}|AuthSampleToken\\AuthSampleToken.csproj|solutionrelative:authsampletoken\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3824BB33-018D-45D5-8BAA-259375FCC544}|AuthSampleToken\\AuthSampleToken.csproj|d:\\codes\\csharp\\authsampletoken\\backend\\authsampletoken\\authsampletoken\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3824BB33-018D-45D5-8BAA-259375FCC544}|AuthSampleToken\\AuthSampleToken.csproj|solutionrelative:authsampletoken\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3824BB33-018D-45D5-8BAA-259375FCC544}|AuthSampleToken\\AuthSampleToken.csproj|d:\\codes\\csharp\\authsampletoken\\backend\\authsampletoken\\authsampletoken\\models\\updaterolemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3824BB33-018D-45D5-8BAA-259375FCC544}|AuthSampleToken\\AuthSampleToken.csproj|solutionrelative:authsampletoken\\models\\updaterolemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3824BB33-018D-45D5-8BAA-259375FCC544}|AuthSampleToken\\AuthSampleToken.csproj|d:\\codes\\csharp\\authsampletoken\\backend\\authsampletoken\\authsampletoken\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3824BB33-018D-45D5-8BAA-259375FCC544}|AuthSampleToken\\AuthSampleToken.csproj|solutionrelative:authsampletoken\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3824BB33-018D-45D5-8BAA-259375FCC544}|AuthSampleToken\\AuthSampleToken.csproj|d:\\codes\\csharp\\authsampletoken\\backend\\authsampletoken\\authsampletoken\\models\\refreshrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3824BB33-018D-45D5-8BAA-259375FCC544}|AuthSampleToken\\AuthSampleToken.csproj|solutionrelative:authsampletoken\\models\\refreshrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3824BB33-018D-45D5-8BAA-259375FCC544}|AuthSampleToken\\AuthSampleToken.csproj|d:\\codes\\csharp\\authsampletoken\\backend\\authsampletoken\\authsampletoken\\data\\dbseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3824BB33-018D-45D5-8BAA-259375FCC544}|AuthSampleToken\\AuthSampleToken.csproj|solutionrelative:authsampletoken\\data\\dbseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3824BB33-018D-45D5-8BAA-259375FCC544}|AuthSampleToken\\AuthSampleToken.csproj|d:\\codes\\csharp\\authsampletoken\\backend\\authsampletoken\\authsampletoken\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3824BB33-018D-45D5-8BAA-259375FCC544}|AuthSampleToken\\AuthSampleToken.csproj|solutionrelative:authsampletoken\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3824BB33-018D-45D5-8BAA-259375FCC544}|AuthSampleToken\\AuthSampleToken.csproj|d:\\codes\\csharp\\authsampletoken\\backend\\authsampletoken\\authsampletoken\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3824BB33-018D-45D5-8BAA-259375FCC544}|AuthSampleToken\\AuthSampleToken.csproj|solutionrelative:authsampletoken\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3824BB33-018D-45D5-8BAA-259375FCC544}|AuthSampleToken\\AuthSampleToken.csproj|d:\\codes\\csharp\\authsampletoken\\backend\\authsampletoken\\authsampletoken\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3824BB33-018D-45D5-8BAA-259375FCC544}|AuthSampleToken\\AuthSampleToken.csproj|solutionrelative:authsampletoken\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3824BB33-018D-45D5-8BAA-259375FCC544}|AuthSampleToken\\AuthSampleToken.csproj|d:\\codes\\csharp\\authsampletoken\\backend\\authsampletoken\\authsampletoken\\authsampletoken.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{3824BB33-018D-45D5-8BAA-259375FCC544}|AuthSampleToken\\AuthSampleToken.csproj|solutionrelative:authsampletoken\\authsampletoken.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UpdateRoleModel.cs",
+              "DocumentMoniker": "D:\\Codes\\CSharp\\AuthSampleToken\\backend\\AuthSampleToken\\AuthSampleToken\\Models\\UpdateRoleModel.cs",
+              "RelativeDocumentMoniker": "AuthSampleToken\\Models\\UpdateRoleModel.cs",
+              "ToolTip": "D:\\Codes\\CSharp\\AuthSampleToken\\backend\\AuthSampleToken\\AuthSampleToken\\Models\\UpdateRoleModel.cs",
+              "RelativeToolTip": "AuthSampleToken\\Models\\UpdateRoleModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T04:20:44.964Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "D:\\Codes\\CSharp\\AuthSampleToken\\backend\\AuthSampleToken\\AuthSampleToken\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "AuthSampleToken\\Controllers\\UserController.cs",
+              "ToolTip": "D:\\Codes\\CSharp\\AuthSampleToken\\backend\\AuthSampleToken\\AuthSampleToken\\Controllers\\UserController.cs",
+              "RelativeToolTip": "AuthSampleToken\\Controllers\\UserController.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAIwDUAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T09:55:52.512Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RefreshRequest.cs",
+              "DocumentMoniker": "D:\\Codes\\CSharp\\AuthSampleToken\\backend\\AuthSampleToken\\AuthSampleToken\\Models\\RefreshRequest.cs",
+              "RelativeDocumentMoniker": "AuthSampleToken\\Models\\RefreshRequest.cs",
+              "ToolTip": "D:\\Codes\\CSharp\\AuthSampleToken\\backend\\AuthSampleToken\\AuthSampleToken\\Models\\RefreshRequest.cs",
+              "RelativeToolTip": "AuthSampleToken\\Models\\RefreshRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T09:30:50.53Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LoginModel.cs",
+              "DocumentMoniker": "D:\\Codes\\CSharp\\AuthSampleToken\\backend\\AuthSampleToken\\AuthSampleToken\\Models\\LoginModel.cs",
+              "RelativeDocumentMoniker": "AuthSampleToken\\Models\\LoginModel.cs",
+              "ToolTip": "D:\\Codes\\CSharp\\AuthSampleToken\\backend\\AuthSampleToken\\AuthSampleToken\\Models\\LoginModel.cs",
+              "RelativeToolTip": "AuthSampleToken\\Models\\LoginModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T09:14:41.12Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Codes\\CSharp\\AuthSampleToken\\backend\\AuthSampleToken\\AuthSampleToken\\appsettings.json",
+              "RelativeDocumentMoniker": "AuthSampleToken\\appsettings.json",
+              "ToolTip": "D:\\Codes\\CSharp\\AuthSampleToken\\backend\\AuthSampleToken\\AuthSampleToken\\appsettings.json",
+              "RelativeToolTip": "AuthSampleToken\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-28T09:13:13.55Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Codes\\CSharp\\AuthSampleToken\\backend\\AuthSampleToken\\AuthSampleToken\\Program.cs",
+              "RelativeDocumentMoniker": "AuthSampleToken\\Program.cs",
+              "ToolTip": "D:\\Codes\\CSharp\\AuthSampleToken\\backend\\AuthSampleToken\\AuthSampleToken\\Program.cs",
+              "RelativeToolTip": "AuthSampleToken\\Program.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAUwEMAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T09:07:44.401Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "D:\\Codes\\CSharp\\AuthSampleToken\\backend\\AuthSampleToken\\AuthSampleToken\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "AuthSampleToken\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "D:\\Codes\\CSharp\\AuthSampleToken\\backend\\AuthSampleToken\\AuthSampleToken\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "AuthSampleToken\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T06:44:13.968Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\Codes\\CSharp\\AuthSampleToken\\backend\\AuthSampleToken\\AuthSampleToken\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "AuthSampleToken\\Controllers\\AuthController.cs",
+              "ToolTip": "D:\\Codes\\CSharp\\AuthSampleToken\\backend\\AuthSampleToken\\AuthSampleToken\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "AuthSampleToken\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHMAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T06:39:23.933Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DbSeeder.cs",
+              "DocumentMoniker": "D:\\Codes\\CSharp\\AuthSampleToken\\backend\\AuthSampleToken\\AuthSampleToken\\Data\\DbSeeder.cs",
+              "RelativeDocumentMoniker": "AuthSampleToken\\Data\\DbSeeder.cs",
+              "ToolTip": "D:\\Codes\\CSharp\\AuthSampleToken\\backend\\AuthSampleToken\\AuthSampleToken\\Data\\DbSeeder.cs",
+              "RelativeToolTip": "AuthSampleToken\\Data\\DbSeeder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T06:43:51.871Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\Codes\\CSharp\\AuthSampleToken\\backend\\AuthSampleToken\\AuthSampleToken\\Models\\User.cs",
+              "RelativeDocumentMoniker": "AuthSampleToken\\Models\\User.cs",
+              "ToolTip": "D:\\Codes\\CSharp\\AuthSampleToken\\backend\\AuthSampleToken\\AuthSampleToken\\Models\\User.cs",
+              "RelativeToolTip": "AuthSampleToken\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T06:42:32.42Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AuthSampleToken",
+              "DocumentMoniker": "D:\\Codes\\CSharp\\AuthSampleToken\\backend\\AuthSampleToken\\AuthSampleToken\\AuthSampleToken.csproj",
+              "RelativeDocumentMoniker": "AuthSampleToken\\AuthSampleToken.csproj",
+              "ToolTip": "D:\\Codes\\CSharp\\AuthSampleToken\\backend\\AuthSampleToken\\AuthSampleToken\\AuthSampleToken.csproj",
+              "RelativeToolTip": "AuthSampleToken\\AuthSampleToken.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-28T06:38:05.852Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

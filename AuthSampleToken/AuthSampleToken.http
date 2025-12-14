@@ -1,0 +1,6 @@
+@AuthSampleToken_HostAddress = http://localhost:5062
+
+GET {{AuthSampleToken_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
